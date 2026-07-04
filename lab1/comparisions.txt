@@ -1,0 +1,17 @@
+Sorting Algorithm Comparison
+===========================
+
+This comparison focuses on average-case time complexity and space complexity.
+
+Algorithm                Time Complexity (Average)   Space Complexity
+------------------------ --------------------------- -----------------
+Quick Sort               O(n log n)                  O(log n) auxiliary
+Heap Sort                O(n log n)                  O(1) auxiliary
+Merge Sort               O(n log n)                  O(n) auxiliary
+JavaScript Array.sort()  O(n log n)                  O(n) or O(log n) depending on engine implementation
+
+Notes:
+- Quick Sort is usually fast in practice, but its worst-case time is O(n^2) when the pivot is repeatedly bad.
+- Heap Sort has guaranteed O(n log n) time and uses constant extra space, but it is generally slower in practice than Quick Sort.
+- Merge Sort is stable and has predictable O(n log n) time, but it needs extra memory for merging.
+- JavaScript's built-in Array.sort() is typically implemented as a highly optimized hybrid algorithm and may perform better than simple implementations of Quick Sort or Merge Sort for many cases.
